@@ -4,6 +4,14 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 
 ## Current test version
 
+- 1.0.0-alpha.12.8 (build 68, versionCode 25): verified display capability across output modes and update release notes. Device testing pending.
+- [Signed APK](apk/AirMirror-TV-25.apk)
+- [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.8-68-source.tar.gz)
+- [APK signature verification report](signature/AirMirror-TV-25.txt)
+- [Update manifest](latest.json)
+
+## Previous version (build 67)
+
 - 1.0.0-alpha.12.7 (build 67, versionCode 24): experimental video queue profiles, anonymous local JSON export, purple selected options. Device testing pending; no telemetry upload.
 - [Signed APK](apk/AirMirror-TV-24.apk)
 - [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.7-67-source.tar.gz)
