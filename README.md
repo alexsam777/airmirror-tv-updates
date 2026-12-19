@@ -4,6 +4,14 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 
 ## Current test version
 
+- 1.0.0-alpha.13.1 (build 77, versionCode 28): audio-only connection progress fix and experimental music remote controls, when supported by the sender. Device testing pending.
+- [Signed APK](apk/AirMirror-TV-28.apk)
+- [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.13.1-77-source.tar.gz)
+- [APK signature verification report](signature/AirMirror-TV-28.txt)
+- [Update manifest](latest.json)
+
+## Previous version (build 76)
+
 - 1.0.0-alpha.13 (build 76, versionCode 27): experimental music metadata and cover art when provided by the sender.
 - [Signed APK](apk/AirMirror-TV-27.apk)
 - [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.13-76-source.tar.gz)

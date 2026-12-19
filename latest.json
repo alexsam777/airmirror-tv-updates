@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 27,
-  "versionName": "1.0.0-alpha.13",
-  "size": 2432895,
-  "sha256": "4f346009b1689b709a21d968f56605541c3e7770239ea0edf87e7cb82bca4b50",
-  "notesRu": "• Экран музыки с обложкой, названием трека, исполнителем и альбомом при передаче метаданных по AirPlay.\n• При отсутствии метаданных — заставка AirMirror TV.\n• Сведения о музыке не сохраняются и не отправляются на сервер.",
-  "notesEn": "• Now playing screen with cover art, title, artist and album when supplied by AirPlay.\n• AirMirror TV placeholder when metadata is missing.\n• Music metadata is not stored or uploaded."
+  "versionCode": 28,
+  "versionName": "1.0.0-alpha.13.1",
+  "size": 2453751,
+  "sha256": "8e19812b4bd3f4617b4154f50f53fff2b1664f0ba17d77633c112d6dcc7d7928",
+  "notesRu": "• При передаче только звука больше нет ожидания первого видеокадра.\n• Музыкальный экран открывается без ожидания обложки и сведений о треке.\n• Повтор экрана сохраняет видеостатусы.\n• Управление музыкой с пульта: пауза, смена трека и перемотка при поддержке источником.",
+  "notesEn": "• Audio-only playback no longer waits for a video frame.\n• Music screen opens without waiting for artwork or track information.\n• Screen mirroring retains its video-specific progress.\n• Music remote: play/pause, track changes and seeking when supported by the sender."
 }
