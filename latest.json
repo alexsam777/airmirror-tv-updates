@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 26,
-  "versionName": "1.0.0-alpha.12.9",
-  "size": 2428799,
-  "sha256": "ef6909ac43cd74afcc94a91bde4dd2443af64bf97e8a5506d7ee3fca39778778",
-  "notesRu": "• Раздел «Поблагодарить автора» с QR-кодом добровольного перевода.\n• Приложение остаётся бесплатным, без лицензий и ограничений.\n• Воспроизведение, настройки качества и обновления сохранены.",
-  "notesEn": "• Thank the author screen with a voluntary transfer QR code.\n• App remains free with no licensing or limitations.\n• Playback, quality settings and updates unchanged."
+  "versionCode": 27,
+  "versionName": "1.0.0-alpha.13",
+  "size": 2432895,
+  "sha256": "4f346009b1689b709a21d968f56605541c3e7770239ea0edf87e7cb82bca4b50",
+  "notesRu": "• Экран музыки с обложкой, названием трека, исполнителем и альбомом при передаче метаданных по AirPlay.\n• При отсутствии метаданных — заставка AirMirror TV.\n• Сведения о музыке не сохраняются и не отправляются на сервер.",
+  "notesEn": "• Now playing screen with cover art, title, artist and album when supplied by AirPlay.\n• AirMirror TV placeholder when metadata is missing.\n• Music metadata is not stored or uploaded."
 }
