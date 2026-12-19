@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 25,
-  "versionName": "1.0.0-alpha.12.8",
-  "size": 2404149,
-  "sha256": "f32e3b9fe8d0bfaed105a4147cfc8e8bae2f0c242d0f001309bec9a09bdd377c",
-  "notesRu": "• Раздельная проверка текущего HDMI-режима и подтверждённой поддержки 4K.\n• Выбор 4K доступен на подтверждённом телевизоре при HDMI 1080p.\n• При проверке обновлений показывается список изменений и выбор установки.\n• Звук, быстрый старт и предыдущие профили воспроизведения сохранены.",
-  "notesEn": "• Separate current HDMI mode from verified 4K capability.\n• Allow 4K streams on a verified display with HDMI in 1080p.\n• Show release notes and an install/later choice when checking updates.\n• Preserve audio, fast startup and existing playback profiles."
+  "versionCode": 26,
+  "versionName": "1.0.0-alpha.12.9",
+  "size": 2428799,
+  "sha256": "ef6909ac43cd74afcc94a91bde4dd2443af64bf97e8a5506d7ee3fca39778778",
+  "notesRu": "• Раздел «Поблагодарить автора» с QR-кодом добровольного перевода.\n• Приложение остаётся бесплатным, без лицензий и ограничений.\n• Воспроизведение, настройки качества и обновления сохранены.",
+  "notesEn": "• Thank the author screen with a voluntary transfer QR code.\n• App remains free with no licensing or limitations.\n• Playback, quality settings and updates unchanged."
 }

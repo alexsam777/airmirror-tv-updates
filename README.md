@@ -4,6 +4,14 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 
 ## Current test version
 
+- 1.0.0-alpha.12.9 (build 73, versionCode 26): optional author support QR; no playback changes.
+- [Signed APK](apk/AirMirror-TV-26.apk)
+- [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.9-73-source.tar.gz)
+- [APK signature verification report](signature/AirMirror-TV-26.txt)
+- [Update manifest](latest.json)
+
+## Previous version (build 68)
+
 - 1.0.0-alpha.12.8 (build 68, versionCode 25): verified display capability across output modes and update release notes. Device testing pending.
 - [Signed APK](apk/AirMirror-TV-25.apk)
 - [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.8-68-source.tar.gz)
@@ -56,3 +64,4 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 - 1.0.0-alpha.11 (build 59): [APK](apk/AirMirror-TV-16.apk), [corresponding source](source/AirMirror-TV-1.0.0-alpha.11-59-source.tar.gz), [signature report](signature/AirMirror-TV-16.txt).
 
 Install on trusted local networks only. Source includes integration scripts and upstream source and license notices. No activation or payment required. Android may request installation confirmation. Updates are voluntary.
+
