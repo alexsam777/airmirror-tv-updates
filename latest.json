@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 21,
-  "versionName": "1.0.0-alpha.12.4",
-  "size": 413081,
-  "sha256": "d28caf4dd8e6fa4f1da9bbfa742cf66b25d8717f0dac8838e26e44100a287a36"
+  "versionCode": 22,
+  "versionName": "1.0.0-alpha.12.5",
+  "size": 417177,
+  "sha256": "924a288b1c69106512483e63b6667d12b84c7c32e2af5e45408fd50c09b13f66"
 }
