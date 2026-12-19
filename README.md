@@ -4,6 +4,14 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 
 ## Current test version
 
+- 1.0.0-alpha.12.4 (build 64, versionCode 21): end-to-end update test; download diagnostics and fallback.
+- [Signed APK](apk/AirMirror-TV-21.apk)
+- [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.4-64-source.tar.gz)
+- [APK signature verification report](signature/AirMirror-TV-21.txt)
+- [Update manifest](latest.json)
+
+## Previous version (build 61)
+
 - 1.0.0-alpha.12.1 (build 61, versionCode 18)
 - 1080p/4K capability checks, neutral button styling with focus highlight, stream resolution in history.
 - [Signed APK](apk/AirMirror-TV-18.apk)
