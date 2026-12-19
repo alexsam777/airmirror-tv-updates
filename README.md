@@ -4,6 +4,14 @@ Experimental alpha channel. Not a stable release. Device testing ongoing.
 
 ## Current test version
 
+- 1.0.0-alpha.12.6 (build 66, versionCode 23): experimental audio negotiation compatibility, display capability fallback, prepared foreground surface. Device testing pending.
+- [Signed APK](apk/AirMirror-TV-23.apk)
+- [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.6-66-source.tar.gz)
+- [APK signature verification report](signature/AirMirror-TV-23.txt)
+- [Update manifest](latest.json)
+
+## Previous version (build 65)
+
 - 1.0.0-alpha.12.5 (build 65, versionCode 22): audio and HDMI diagnostics; no playback changes.
 - [Signed APK](apk/AirMirror-TV-22.apk)
 - [Corresponding GPL-3.0 source and notices](source/AirMirror-TV-1.0.0-alpha.12.5-65-source.tar.gz)

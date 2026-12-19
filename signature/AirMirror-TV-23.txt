@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=AirMirror TV
+Signer #1 certificate SHA-256 digest: 548706e0edaf9e52062a5e4e83fd6056eccb9c55346c4546fe1efaa1e5638b9e
+Signer #1 certificate SHA-1 digest: 070e9ad61540699b22daec5cc2ba89d9fcc3aa3b
+Signer #1 certificate MD5 digest: 4f4a72dc41764c6e9627df8654404ab8
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 6c7556622d36cd2c3567459fb47c914799a9a2ff18cc71501fbe337df24ce948
+Signer #1 public key SHA-1 digest: 770ab2edda69125c7b10afd1c7954df3ebc6c999
+Signer #1 public key MD5 digest: 333da512148b765c63ba5208011f64f8
