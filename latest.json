@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 28,
-  "versionName": "1.0.0-alpha.13.1",
-  "size": 2453751,
-  "sha256": "8e19812b4bd3f4617b4154f50f53fff2b1664f0ba17d77633c112d6dcc7d7928",
-  "notesRu": "• При передаче только звука больше нет ожидания первого видеокадра.\n• Музыкальный экран открывается без ожидания обложки и сведений о треке.\n• Повтор экрана сохраняет видеостатусы.\n• Управление музыкой с пульта: пауза, смена трека и перемотка при поддержке источником.",
-  "notesEn": "• Audio-only playback no longer waits for a video frame.\n• Music screen opens without waiting for artwork or track information.\n• Screen mirroring retains its video-specific progress.\n• Music remote: play/pause, track changes and seeking when supported by the sender."
+  "versionCode": 29,
+  "versionName": "1.0.0-alpha.13.2",
+  "size": 2461943,
+  "sha256": "644845ad879cd7202748179183f4b5fab5cb93bec8ccd799dfc97d72738ca2f4",
+  "notesRu": "• Шкала времени трека по данным AirPlay, если источник их передаёт.\n• Стрелки пульта и OK: экспериментальная точная перемотка при поддержке источника.\n• Уточнённые ошибки управления и повторный поиск канала.\n• Звук, видео и подпись APK без изменений.",
+  "notesEn": "• Timeline from AirPlay progress metadata when available.\n• Arrow keys and OK: experimental accurate seeking when supported by sender.\n• Detailed remote-control errors and rediscovery.\n• Audio, video and APK signing unchanged."
 }
