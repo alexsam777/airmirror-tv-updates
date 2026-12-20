@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 30,
-  "versionName": "1.0.0-alpha.13.3",
-  "size": 2466039,
-  "sha256": "f4dcd4a6492ff7a5a11baaad5694de03af2f108255b718636762927370ece9e2",
-  "notesRu": "• Аудиотрансляции в истории, отдельная маркировка аудио и видео.\n• Убрано лишнее подтверждение после загрузки APK.\n• Экспериментальная совместимость DACP, повторное обнаружение канала, точные сведения об ошибках. Управление зависит от iPhone.\n• Трансляция и подпись APK без изменений.",
-  "notesEn": "• Audio sessions in history, separate audio and video labels.\n• Removed extra confirmation after download.\n• Experimental DACP compatibility, rediscovery and precise error details. Remote control depends on sender.\n• Streaming and APK signing unchanged."
+  "versionCode": 31,
+  "versionName": "1.0.0-alpha.13.4",
+  "size": 2474619,
+  "sha256": "218c8f28f81f3e7b7e70a16e088ea115a9166d826640946d713a508459ad9f4b",
+  "notesRu": "• Компактный главный экран с русифицированным статусом.\n• Одинаковые кнопки в сетке 2 × 2, иконки и комфортные отступы.\n• Адаптация под размер экрана и подсветка фокуса.\n• Функции трансляции и управления без изменений.",
+  "notesEn": "• Compact main screen and localized status.\n• Equal 2 × 2 action buttons with icons and spacing.\n• Responsive layout and focus highlight.\n• Streaming and remote-control functions unchanged."
 }
