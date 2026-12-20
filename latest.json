@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 29,
-  "versionName": "1.0.0-alpha.13.2",
-  "size": 2461943,
-  "sha256": "644845ad879cd7202748179183f4b5fab5cb93bec8ccd799dfc97d72738ca2f4",
-  "notesRu": "• Шкала времени трека по данным AirPlay, если источник их передаёт.\n• Стрелки пульта и OK: экспериментальная точная перемотка при поддержке источника.\n• Уточнённые ошибки управления и повторный поиск канала.\n• Звук, видео и подпись APK без изменений.",
-  "notesEn": "• Timeline from AirPlay progress metadata when available.\n• Arrow keys and OK: experimental accurate seeking when supported by sender.\n• Detailed remote-control errors and rediscovery.\n• Audio, video and APK signing unchanged."
+  "versionCode": 30,
+  "versionName": "1.0.0-alpha.13.3",
+  "size": 2466039,
+  "sha256": "f4dcd4a6492ff7a5a11baaad5694de03af2f108255b718636762927370ece9e2",
+  "notesRu": "• Аудиотрансляции в истории, отдельная маркировка аудио и видео.\n• Убрано лишнее подтверждение после загрузки APK.\n• Экспериментальная совместимость DACP, повторное обнаружение канала, точные сведения об ошибках. Управление зависит от iPhone.\n• Трансляция и подпись APK без изменений.",
+  "notesEn": "• Audio sessions in history, separate audio and video labels.\n• Removed extra confirmation after download.\n• Experimental DACP compatibility, rediscovery and precise error details. Remote control depends on sender.\n• Streaming and APK signing unchanged."
 }
