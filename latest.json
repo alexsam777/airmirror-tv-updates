@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "packageName": "com.airmirror.tv",
-  "versionCode": 33,
-  "versionName": "1.0.0-alpha.13.6",
+  "versionCode": 34,
+  "versionName": "1.0.0-alpha.13.7",
   "size": 2486907,
-  "sha256": "2de74256c47987b2eaccc17f720753e50b981534046daefc7ff907ff75a83365",
-  "notesRu": "• Экспериментальный обратный канал AirPlay для паузы и смены трека.\n• Включается отдельно; прежний режим по умолчанию.\n• Совместимость с iPhone требует проверки. Перемотка по новому каналу не реализована.",
-  "notesEn": "• Experimental AirPlay reverse channel for play/pause and track changes.\n• Opt-in; existing mode remains default.\n• iPhone compatibility needs device testing. Event seeking is not implemented."
+  "sha256": "ae8c385fc9a127636f69f13912d60f2090fea7895cb8f5a79327bca1b4be5d54",
+  "notesRu": "• Совместимость шифрования AirPlay Event с Android.\n• Точная диагностика причины отсутствия канала управления.\n• Новый режим остаётся экспериментальным; обычная трансляция без изменений.",
+  "notesEn": "• Android-compatible event-channel cipher names.\n• Specific event initialization diagnostics.\n• Experimental mode; normal streaming unchanged."
 }
